@@ -1,0 +1,12 @@
+# Local experiment artifacts
+benchmark_reports/
+checkpoints/
+results/
+test_results/
+result.txt
+
+# Local datasets are expected to be provisioned separately on each machine.
+dataset/
+
+# Codex/local agent state
+.codex
